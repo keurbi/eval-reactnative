@@ -20,3 +20,4 @@ web-build/
 
 # Misc
 .env
+.history/
