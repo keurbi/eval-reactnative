@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "Transport Obstacles",
+    "slug": "transport-obstacles",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "jsEngine": "hermes",
+    "platforms": ["ios", "android"],
+    "android": {
+      "permissions": ["ACCESS_FINE_LOCATION"]
+    },
+    "ios": {
+      "supportsTablet": false,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "L'application utilise votre position pour enregistrer l'emplacement des obstacles."
+      }
+    }
+  }
+}
